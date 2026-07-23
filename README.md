@@ -299,5 +299,5 @@ Each agent's output is streamed to the frontend immediately upon completion, so 
 
 **Sagar R**
 - GitHub: https://github.com/Sagar-R26
-- Project: AI Meeting Summarizer
+- Project: AI Multi Agent Travel Planner
 
