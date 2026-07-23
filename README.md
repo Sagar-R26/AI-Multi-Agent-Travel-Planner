@@ -130,8 +130,8 @@ certifi>=2025.0.0
 ### 1. Clone the Repository
 
 ```bash
-git clone <repo-url>
-cd tripmate-ai
+git clone https://github.com/Sagar-R26/AI-Multi-Agent-Travel-Planner.git
+cd AI-Multi-Agent-Travel-Planner
 ```
 
 ### 2. Install Python Dependencies
@@ -293,3 +293,11 @@ Each agent's output is streamed to the frontend immediately upon completion, so 
 - [Tavily](https://tavily.com) — AI-optimised web search API
 - [FastAPI](https://fastapi.tiangolo.com) — Modern Python web framework
 - [airportsdata](https://github.com/mwengler/airportsdata) — Airport database package
+
+  
+ ## Author
+
+**Sagar R**
+- GitHub: https://github.com/Sagar-R26
+- Project: AI Meeting Summarizer
+
